@@ -1,0 +1,24 @@
+# 项目通用规则。任务 1A 继续补齐本机配置、运行日志和仓外数据规则。
+node_modules/
+.DS_Store
+
+# 本机配置：含本机密钥，只在本地存在，绝不入库
+services/assignment/.env.local
+*.env.local
+.env
+
+# 运行日志：服务启动后追加，每台机器都不一样
+var/runtime/
+*.log
+
+# 仓外数据：按发布清单登记 dataset-v1.0 从材料包取回，不入库
+data/external/
+
+# 常见临时产物与编辑器/系统文件
+*.tmp
+*.bak
+*.swp
+*~
+.idea/
+.vscode/
+Thumbs.db
